@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.3.0] - 2026-11-26
+## [1.3.0] - 2026-12-07
 
 ### Added
 
@@ -89,6 +89,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The touch-sky apex keeps the full stop. Its two legs double back on each
   other, so it is the one corner an arc would round off entirely, levelling the
   aircraft out short of the altitude the climb exists to reach.
+
+- Python 3.12 and 3.13 are now supported and tested in CI.
 
 ### Fixed
 

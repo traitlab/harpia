@@ -5,7 +5,7 @@
 <h1 align="center">harpia</h1>
 
 <p align="center">
-<img src="https://img.shields.io/badge/python-3.11-blue" alt="Python 3.11">
+<img src="https://img.shields.io/badge/python-3.11%20|%203.12%20|%203.13-blue" alt="Python 3.11 | 3.12 | 3.13">
 <img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT">
 <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey" alt="Platform: Windows | Linux">
 <a href="https://doi.org/10.1111/2041-210x.70415"><img src="https://img.shields.io/badge/Methods_in_Ecology_and_Evolution-E8636F.svg" alt="Read the paper"></a>
@@ -66,7 +66,7 @@ git clone https://github.com/traitlab/harpia.git
 cd harpia
 ```
 
-Install the required Python packages in a python 3.11 conda environment:
+Install the required Python packages in a Python 3.11–3.13 conda environment:
 
 ```bash
 conda create -n harpia python=3.11
