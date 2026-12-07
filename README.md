@@ -46,6 +46,11 @@ Chooses the aircraft yaw for each photo burst, trading frame consistency against
 - **`north`** (default): rotate to true north before shooting, so photos of the same feature line up across missions
 - **`arrival`**: keep the heading the drone arrived with, saving a rotation at every feature
 
+### 🔄 Coordinated Turns (new in 1.3.0)
+The drone flies smoothly through the waypoints between features instead of stopping at each one, which makes missions shorter:
+- **`coordinated`** (default): arcs through transit waypoints, still stopping at approach waypoint above each feature before descending; the arc stays within `buffer_feature`
+- **`stop`**: full stop at every waypoint, as before 1.3.0, for when the drone must follow the straight legs exactly (e.g. tight gaps or close obstacles)
+
 ### 🚁 Takeoff Site Coordinates
 Optionally specify takeoff coordinates (`--takeoff-coords` or in YAML config). The first waypoint will be automatically selected as the closest one to the provided coordinates, optimizing the initial flight path from the takeoff location.
 - **Purpose**: Start the mission from a defined first waypoint for improved route planning
